@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.list-wrapper{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-left: 450px;
+    margin-top: -18px;
+}
+ul,ol{
+    list-style: none;
+}
+.area{
+    font-size: 20px;
+    margin-left: 112px;
+}
+.button{
+   margin-left: 400px;
+   padding: 5px;
+   border-radius: 20px;
+   background-color: #485C11;
+   color: white;
+}
+.h1{
+    font-size: 150px;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.img{
+    margin-left: 290px;
+   
+}
+.wrapper2{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+.p{
+    margin-left: 112px;
+    margin-top: 100px;
+}
+.section2{
+    font-size: 50px;
+    margin-left: 112px;
+   margin-top: 10px;
+}
+.p3{
+    margin-left: 112px;
+    margin-top: 90px;
+}
+.wrapper4{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 50px;
+}
+.nn{
+    margin-top: 50px;
+}
+.h2{
+    font-size: 30px;
+    margin-top: 50px;
+}
+.li{
+    margin-top: 20px;
+}
+.wrapper5{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.p5{
+    width: 540px;
+    font-size: 20px;
+}
+.bite{
+    display: flex;
+    gap: 50px;
+    margin-top: 100px;
+    align-items: center;
+}
+.div5{
+    display: flex;
+    margin-left: 112px;
+    gap: 1000px;
+    margin-top: 50px;
+}
+.lio{
+    padding: 5px;
+    border-radius: 55px;
+    background-color: coral;
+    
+}
+.list{
+    font-size: 80px;
+    color: darkolivegreen;
+    margin-bottom: 5px;
+}
+.wrapper7{
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+    justify-content: center;
+}
+.button5{
+     padding: 10px;
+     border-radius: 50px;
+     background-color: greenyellow;
+     margin-top: 10px;
+}
