@@ -113,3 +113,22 @@ ul,ol{
      background-color: greenyellow;
      margin-top: 10px;
 }
+.imgkatta{
+    margin-left: 112px;
+}
+.BONET{
+    display: flex;
+    margin-left: 112px;
+    gap: 50px;
+}
+.smalwrapper{
+    display: flex;
+    gap: 1100px;
+    align-items: center;
+    margin-left: 112px;
+    margin-top: 50px;
+
+}
+.hr{
+    margin-top: 30px;
+}
