@@ -84,7 +84,7 @@ ul,ol{
     margin-top: 100px;
     align-items: center;
 }
-.div5{
+.div5{  
     display: flex;
     margin-left: 112px;
     gap: 1000px;
